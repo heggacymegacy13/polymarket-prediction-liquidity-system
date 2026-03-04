@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / tooling
+.vscode/
+.idea/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+
+# Environment
+.env
+.env.*
+
+# SQLite / local DB
+*.db
+*.sqlite3
+
+# Coverage
+.coverage*
+htmlcov/
+
